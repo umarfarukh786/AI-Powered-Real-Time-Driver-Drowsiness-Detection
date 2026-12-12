@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime SQLite database files
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Large or temporary sample/uploaded videos
+data/sample_videos/*.mp4
+data/sample_videos/*.avi
+data/sample_videos/*.mov
+data/sample_videos/*.mkv
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
